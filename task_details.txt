@@ -1,0 +1,82 @@
++-----------+
+|Description|
++-----------+
+Extract candidate information from both structured and unstructured data sources.
+
++------------+
+|Requirements|
++------------+
+* Use Python and the Flask framework.
+* Implement extraction from:
+	* Structured data: Naukri Excel downloads.
+	* Unstructured data: Scanned resumes in different formats.
+* Review the provided formats before implementation.
+
++------------------+
+|Additional Details| 
++------------------+
+RESDEX Login for Structured Data
+If recruiter login is not available, you can proceed with any sample data for testing.
+
+Formats for Unstructured Data
+The unstructured data can be in any format, including PDF, DOCX, PNG, JPG, or scanned copies of resumes.
+
+Need for Flask
+Use Flask only if needed. If there’s no specific requirement for a UI or API, it’s not mandatory.
+
+Extraction Techniques (OCR/NLP/LLM)
+You can use any technique (OCR, NLP, LLM, or a combination) as long as the extraction results are accurate and effective.
+
+Information to Extract & Summarization
+Extract all possible information from the document (e.g., name, contact details, experience, education, skills, certifications, etc.).
+Summarization is optional and can be included if required.
+
+Storage Format
+The extracted information should be stored in a database if possible.
+If a database is not feasible, store it locally or in any practical format that works for the system.
+
+Fake Resume Detection
+If possible, implement both resume extraction and fake resume identification. However, detecting fake resumes is a separate task and may require additional logic.
+
+
++-------+
+|Sources|
++-------+
+Affinda
+Apriora AI
+iview AI
+
++--------+
+|Packages|
++--------+
+pdfplumber, py>=3.9
+ollama, py>=3.8
+nltk, py>=3.8
+pandas, py>=3.9
+langchain, py>=3.9
+transformers,py=3.9,3.10
+pytesseract, py>=3.8
+matplotlib, py>=3.10
+opencv-python, py>=3.6
+python-docx, py>=3.7
+openpyxl, py>=3.8
+pyresparser, py=3.10
+pymupdf, py>=3.9
+pymupdf4llm, py>=3.9
+paddlepaddle, py>=3.8
+paddleocr, py>=3.8
+pdf2docx, py>=3.6
+spire.doc, py>=3.7
+docx2pdf, py>=3.5
+
++-----+
+|Ideas|
++-----+
+1) For .pdf
+	(i)Extracting text using pymupdf4llm and sending it to Deepseek LLM to get the proper format
+	(ii) Converting each pdf page to images, passing those to paddleocr and getting the bounding boxes. Then retrieving the content using regex/LLM.
+2) For .docx
+	(i) Use Spire.Doc library to convert .docx to .pdf
+	(ii) After conversion there will be a watermark saying "Evaluation Warning: The document was created with Spire.Doc for Python". This needs to be removed.
+	(iii) Then the same process for .pdf is given
+3) I need to check for selectable text and non-selectable text based on the resume

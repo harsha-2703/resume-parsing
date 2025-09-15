@@ -1,0 +1,88 @@
+Summary (2-4 sentences)
+
+Personal Information
+	Candidate name
+		First Name:
+		Middle Name:
+		Last Name:
+	Date of Birth:
+	Headshot:
+	Nationality:
+	Gender:
+	
+Contact and location
+	Primary email:
+	Secondary email:
+	Phone number:
+	LinkedIn Profile:
+	Github:
+	Website:
+	Portfolio:
+	Location:
+
+Skills
+	Technical skills:
+	Soft skills:
+	Analytical & Research skills:
+	Project Management skills:
+	
+Education and certifications
+	Degree/Certification name:
+	Level : Bachelors/Masters/PhD/Certification
+	Institution:
+	Location:
+	Year of Completion:
+	Grade
+		Score:
+		Unit: Percentage/GPA/Grade
+		
+Work Experience (for each job role)
+	Job title:
+	Organization:
+	Location:
+	Dates: Start Date - End Date (or Present) (Month,Year)
+	Job Type: Full time/part time/intern/contract
+	Job Description:
+	Tools & Technologies used:
+	Key Responsibilities & Achievements: 
+	Total years of experience:
+
+Projects (for each project)
+	Title:
+	Description: (2-3 lines about the project)
+	Role: (Individual/Team Lead/Contributor)
+	Technologies used:
+	Outcome: (Results, impact, achievements)
+	Link: (Github, website, research paper etc)
+
+Achievements
+	Awards & Honors:
+	Patents:
+	Publications:
+	Contributions: (Open-source contributions, speaking engagements, community involvement)
+	
+Hackathons
+	Project name:
+	Key skills:
+	Outcome:
+
+Online Courses
+	Course name:
+	Course Certificate (if any):
+	Issued by:
+
+Hobbies & Interests
+	Hobbies:
+	Interests:
+
+Languages Known
+	Proficiency Level: (Elementary/Limited working/Professional Working/Full Professional/Native)
+	Certificate (if any):
+
+References
+	Reference Name:
+	Credentials:
+	Phone number:
+	Email id:
+
+Others (if any field is left out):
